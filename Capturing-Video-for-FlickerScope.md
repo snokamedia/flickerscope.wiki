@@ -1,5 +1,3 @@
-# Capturing Video for FlickerScope
-
 Many modern phones — especially models from about 2020 onward — can record **240 fps slow-motion video** out of the box, even if the default camera app does not make that obvious. On Android, the easiest way to get reliable clips for FlickerScope is **Open Camera**, a free, open-source app available on **F-Droid** and the **Google Play Store**. It gives much better control over frame rate, resolution, codec, focus, and exposure than most stock camera apps.
 
 ## Recommended app: Open Camera
