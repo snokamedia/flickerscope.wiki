@@ -16,7 +16,7 @@ Open Camera is the best starting point for Android because it exposes the settin
 4. Turn **image stabilization off**.
 5. Set focus to **infinity** or use **manual focus**.
 6. **Lock exposure** so brightness does not drift during recording.
-7. Record a **8–15 second** clip. The extra length lets you trim off the first and last few seconds where pressing the button caused camera shake — use FlickerScope's timeline controls to select only the clean middle segment.
+7. Record a **8–15 second** clip. The extra length lets you trim off the first and last few seconds where pressing the button caused camera shake — use FlickerScope's timeline controls to select only the clean middle segment. A **tripod or phone stand** helps minimize shake.
 8. Open **[FlickerScope](https://snokamedia.github.io/flickerscope/)** in your phone browser and load the video from your gallery.
 
 ### iPhone workflow
